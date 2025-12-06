@@ -1,0 +1,1668 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K N Builders - Trusted Real Estate Developer in Mumbai | Build Your Dream Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #particles-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .text-neutral-700 {
+            color: #0000e4 !important
+        }
+
+        .bg-neutral-900 {
+            --tw-bg-opacity: 1;
+            background-color: #0000e4 !important;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-neutral-700 antialiased">
+
+    <!-- Header -->
+    <header
+        class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-neutral-200/50 transition-all duration-300"
+        id="header">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <div class="text-xl sm:text-2xl font-semibold tracking-tight ">
+                    <span class="tracking-tighter">KN</span> Builders
+                </div>
+                <div class="hidden md:flex items-center gap-8 text-sm font-normal text-neutral-600">
+                    <a href="#about" class="hover:text-neutral-700 transition-colors">About</a>
+                    <a href="#services" class="hover:text-neutral-700 transition-colors">Services</a>
+                    <a href="#specialization" class="hover:text-neutral-700 transition-colors">Specialization</a>
+                    <a href="#gallery" class="hover:text-neutral-700 transition-colors">Projects</a>
+                    <a href="#contact" class="hover:text-neutral-700 transition-colors">Contact</a>
+                </div>
+                <a href="#contact"
+                    class="bg-neutral-900 text-white px-4 sm:px-6 py-2 sm:py-2.5 rounded-lg text-xs sm:text-sm font-medium hover:bg-neutral-800 transition-all duration-300 hover:scale-105">
+                    Get Free Quote
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+        class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-neutral-50 to-neutral-100">
+        <canvas id="particles-canvas"></canvas>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 sm:py-40 text-center">
+            <div class="hero-content">
+                <div
+                    class="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full text-xs sm:text-sm text-neutral-700 mb-6 border border-neutral-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Bandra West, Mumbai</span>
+                </div>
+                <h1
+                    class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tight text-neutral-800 mb-6 leading-tight">
+                    Build Your Dream Home with <br><span class="text-neutral-700">K N Builders and Real Estates</span>
+                </h1>
+                <p
+                    class="text-lg sm:text-xl md:text-2xl text-neutral-600 font-light mb-6 max-w-3xl mx-auto leading-relaxed">
+                    Premium Real Estate Developer &amp; Contractor in Mumbai
+                </p>
+                <p class="text-base sm:text-lg text-neutral-500 font-light mb-12 max-w-2xl mx-auto">
+                    Specializing in residential &amp; commercial projects with quality construction and timely delivery
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#contact"
+                        class="inline-flex items-center gap-3 bg-neutral-900 text-white px-8 py-4 rounded-xl text-base font-medium hover:bg-neutral-800 transition-all duration-300 hover:scale-105 hover:shadow-xl">
+                        Get Free Consultation
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </a>
+                    <a href="tel:+919820598692"
+                        class="inline-flex items-center gap-3 bg-white text-neutral-700 px-8 py-4 rounded-xl text-base font-medium hover:bg-neutral-50 transition-all duration-300 border border-neutral-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                            </path>
+                        </svg>
+                        Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                class="text-neutral-400">
+                <path d="m6 9 6 6 6-6"></path>
+            </svg>
+        </div> -->
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 sm:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-20">
+                <div class="about-image">
+                    <div class="relative">
+                        <div
+                            class="aspect-[4/3] bg-gradient-to-br from-neutral-200 to-neutral-300 rounded-3xl overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"
+                                alt="K N Builders Projects" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 bg-neutral-900 text-white p-6 rounded-2xl shadow-2xl">
+                            <div class="text-4xl font-semibold mb-1">27+</div>
+                            <div class="text-sm text-neutral-300 text-white">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-neutral-700 mb-6">
+                        About K N Builders
+                    </h2>
+                    <p class="text-base sm:text-lg text-neutral-600 leading-relaxed font-light mb-6">
+                        K N Builders is a trusted name in Mumbai's real estate sector, specializing in comprehensive
+                        construction and development services. Located in Bandra West, we have been delivering
+                        exceptional residential and commercial projects for over 27 years.
+                    </p>
+                    <p class="text-base sm:text-lg text-neutral-600 leading-relaxed font-light mb-8">
+                        Our commitment to quality, transparency, and timely delivery has made us one of the preferred
+                        builders in Mumbai. We handle everything from ground-up construction to renovations, ensuring
+                        every project meets the highest standards.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-2 text-sm text-neutral-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="text-green-600">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Licensed &amp; Certified</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-neutral-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="text-green-600">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Quality Materials</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-neutral-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="text-green-600">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Timely Completion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-12">
+                <div class="text-center feature-card">
+                    <div
+                        class="w-16 h-16 sm:w-20 sm:h-20 bg-neutral-100 rounded-2xl flex items-center justify-center mx-auto mb-6 hover:bg-neutral-900 hover:text-white transition-all duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="16" height="20" x="4" y="2" rx="2" ry="2"></rect>
+                            <path d="M9 22v-4h6v4"></path>
+                            <path d="M8 6h.01"></path>
+                            <path d="M16 6h.01"></path>
+                            <path d="M12 6h.01"></path>
+                            <path d="M12 10h.01"></path>
+                            <path d="M12 14h.01"></path>
+                            <path d="M16 10h.01"></path>
+                            <path d="M16 14h.01"></path>
+                            <path d="M8 10h.01"></path>
+                            <path d="M8 14h.01"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-3">Expert Builders</h3>
+                    <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed">
+                        Professional team with extensive construction experience
+                    </p>
+                </div>
+
+                <div class="text-center feature-card">
+                    <div
+                        class="w-16 h-16 sm:w-20 sm:h-20 bg-neutral-100 rounded-2xl flex items-center justify-center mx-auto mb-6 hover:bg-neutral-900 hover:text-white transition-all duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 4h6l3 7H8l3-7Z"></path>
+                            <path d="M14 11v5a2 2 0 0 1-2 2H8"></path>
+                            <path d="m4 15 3-3 3 3"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-3">Quality Construction</h3>
+                    <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed">
+                        Superior materials and craftsmanship in every project
+                    </p>
+                </div>
+
+                <div class="text-center feature-card">
+                    <div
+                        class="w-16 h-16 sm:w-20 sm:h-20 bg-neutral-100 rounded-2xl flex items-center justify-center mx-auto mb-6 hover:bg-neutral-900 hover:text-white transition-all duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-3">On-Time Delivery</h3>
+                    <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed">
+                        Committed to meeting deadlines without compromising quality
+                    </p>
+                </div>
+
+                <div class="text-center feature-card">
+                    <div
+                        class="w-16 h-16 sm:w-20 sm:h-20 bg-neutral-100 rounded-2xl flex items-center justify-center mx-auto mb-6 hover:bg-neutral-900 hover:text-white transition-all duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                            <path d="m9 12 2 2 4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-3">Trusted Partner</h3>
+                    <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed">
+                        Reliable service with transparent communication
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialization Section -->
+    <section id="specialization" class="py-20 sm:py-32 bg-neutral-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 sm:mb-20 specialization-title">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-neutral-700 mb-6">
+                    Our Specialization
+                </h2>
+                <p class="text-base sm:text-lg text-neutral-600 font-light max-w-2xl mx-auto">
+                    Comprehensive construction and development services across Mumbai
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-all duration-300 specialization-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-neutral-100 rounded-xl flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-neutral-700">
+                                    <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-medium text-neutral-700 mb-3">Residential Construction</h3>
+                            <ul class="space-y-2 text-sm text-neutral-600">
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Independent Houses &amp; Villas</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Apartment Complexes</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Row Houses &amp; Bungalows</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Residential Renovations</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-all duration-300 specialization-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-neutral-100 rounded-xl flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-neutral-700">
+                                    <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-medium text-neutral-700 mb-3">Commercial Construction</h3>
+                            <ul class="space-y-2 text-sm text-neutral-600">
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Office Buildings &amp; Corporate Spaces</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Retail &amp; Shopping Complexes</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Showrooms &amp; Warehouses</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Commercial Fit-outs</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-all duration-300 specialization-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-neutral-100 rounded-xl flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-neutral-700">
+                                    <path
+                                        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-medium text-neutral-700 mb-3">Renovation &amp; Remodeling</h3>
+                            <ul class="space-y-2 text-sm text-neutral-600">
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Complete Home Renovations</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Kitchen &amp; Bathroom Remodeling</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Structural Modifications</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Flooring &amp; Ceiling Work</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-all duration-300 specialization-card">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-16 h-16 bg-neutral-100 rounded-xl flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-neutral-700">
+                                    <circle cx="13.5" cy="6.5" r=".5"></circle>
+                                    <circle cx="17.5" cy="10.5" r=".5"></circle>
+                                    <circle cx="8.5" cy="7.5" r=".5"></circle>
+                                    <circle cx="6.5" cy="12.5" r=".5"></circle>
+                                    <path
+                                        d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-xl font-medium text-neutral-700 mb-3">Interior Design &amp; Finishing</h3>
+                            <ul class="space-y-2 text-sm text-neutral-600">
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Custom Interior Design Solutions</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Premium Painting &amp; Finishing</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Modular Furniture &amp; Fixtures</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" class="text-green-600 mt-0.5 flex-shrink-0">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>False Ceiling &amp; Lighting</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 sm:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 sm:mb-20 services-title">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-neutral-700 mb-6">
+                    Complete Construction Services
+                </h2>
+                <p class="text-base sm:text-lg text-neutral-600 font-light max-w-2xl mx-auto">
+                    End-to-end solutions for all your construction needs
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <div
+                    class="bg-neutral-50 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500 service-card group">
+                    <div
+                        class="aspect-[4/3] bg-gradient-to-br from-neutral-200 to-neutral-300 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600"
+                            alt="Building Construction" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/20 group-hover:bg-neutral-900/10 transition-all duration-500">
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-medium text-neutral-700 mb-3">Building Construction</h3>
+                        <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed mb-4">
+                            Complete building construction services from foundation to finishing
+                        </p>
+                        <a href="#contact"
+                            class="inline-flex items-center gap-2 text-sm font-medium text-neutral-700 hover:gap-3 transition-all">
+                            Learn More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-neutral-50 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500 service-card group">
+                    <div
+                        class="aspect-[4/3] bg-gradient-to-br from-neutral-300 to-neutral-400 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600"
+                            alt="Project Management" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/20 group-hover:bg-neutral-900/10 transition-all duration-500">
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-medium text-neutral-700 mb-3">Project Management</h3>
+                        <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed mb-4">
+                            Professional project management ensuring quality and timely delivery
+                        </p>
+                        <a href="#contact"
+                            class="inline-flex items-center gap-2 text-sm font-medium text-neutral-700 hover:gap-3 transition-all">
+                            Learn More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-neutral-50 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500 service-card group">
+                    <div
+                        class="aspect-[4/3] bg-gradient-to-br from-neutral-400 to-neutral-500 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503387837-b154d5074bd2?w=600"
+                            alt="Architectural Design" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/20 group-hover:bg-neutral-900/10 transition-all duration-500">
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-medium text-neutral-700 mb-3">Architectural Design</h3>
+                        <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed mb-4">
+                            Innovative architectural designs tailored to your requirements
+                        </p>
+                        <a href="#contact"
+                            class="inline-flex items-center gap-2 text-sm font-medium text-neutral-700 hover:gap-3 transition-all">
+                            Learn More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-neutral-50 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500 service-card group">
+                    <div
+                        class="aspect-[4/3] bg-gradient-to-br from-neutral-500 to-neutral-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=600" alt="Civil Work"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/20 group-hover:bg-neutral-900/10 transition-all duration-500">
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-medium text-neutral-700 mb-3">Civil &amp; Structural Work
+                        </h3>
+                        <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed mb-4">
+                            Expert civil engineering and structural construction services
+                        </p>
+                        <a href="#contact"
+                            class="inline-flex items-center gap-2 text-sm font-medium text-neutral-700 hover:gap-3 transition-all">
+                            Learn More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-neutral-50 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500 service-card group">
+                    <div
+                        class="aspect-[4/3] bg-gradient-to-br from-neutral-600 to-neutral-700 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600"
+                            alt="Interior Design" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/20 group-hover:bg-neutral-900/10 transition-all duration-500">
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-medium text-neutral-700 mb-3">Interior Designing</h3>
+                        <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed mb-4">
+                            Creative interior solutions that transform spaces beautifully
+                        </p>
+                        <a href="#contact"
+                            class="inline-flex items-center gap-2 text-sm font-medium text-neutral-700 hover:gap-3 transition-all">
+                            Learn More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-neutral-50 rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-500 service-card group">
+                    <div
+                        class="aspect-[4/3] bg-gradient-to-br from-neutral-700 to-neutral-800 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600" alt="Real Estate"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/20 group-hover:bg-neutral-900/10 transition-all duration-500">
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <h3 class="text-xl sm:text-2xl font-medium text-neutral-700 mb-3">Real Estate Development</h3>
+                        <p class="text-sm sm:text-base text-neutral-600 font-light leading-relaxed mb-4">
+                            Comprehensive property development and investment solutions
+                        </p>
+                        <a href="#contact"
+                            class="inline-flex items-center gap-2 text-sm font-medium text-neutral-700 hover:gap-3 transition-all">
+                            Learn More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 sm:py-32 bg-neutral-50 relative overflow-hidden">
+        <canvas id="gallery-particles" class="absolute inset-0 pointer-events-none opacity-30"></canvas>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 sm:mb-20 gallery-title">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-neutral-700 mb-6">
+                    Our Completed Projects
+                </h2>
+                <p class="text-base sm:text-lg text-neutral-600 font-light max-w-2xl mx-auto">
+                    A showcase of excellence across Mumbai's landscape
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <div class="gallery-item group cursor-pointer">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600" alt="Luxury Villa"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/0 group-hover:bg-neutral-900/40 transition-all duration-500 flex items-center justify-center">
+                            <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-white">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                    <path d="M11 8v6"></path>
+                                    <path d="M8 11h6"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-2">Luxury Villa - Bandra</h3>
+                        <p class="text-sm text-neutral-600 font-light">4BHK Independent Villa with Modern Amenities</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600"
+                            alt="Commercial Building" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/0 group-hover:bg-neutral-900/40 transition-all duration-500 flex items-center justify-center">
+                            <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-white">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                    <path d="M11 8v6"></path>
+                                    <path d="M8 11h6"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-2">Commercial Complex</h3>
+                        <p class="text-sm text-neutral-600 font-light">Grade-A Office Space in Prime Location</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600"
+                            alt="Residential Apartment" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/0 group-hover:bg-neutral-900/40 transition-all duration-500 flex items-center justify-center">
+                            <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-white">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                    <path d="M11 8v6"></path>
+                                    <path d="M8 11h6"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-2">Residential Complex</h3>
+                        <p class="text-sm text-neutral-600 font-light">Modern 3BHK &amp; 4BHK Apartments</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600"
+                            alt="Interior Design" class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/0 group-hover:bg-neutral-900/40 transition-all duration-500 flex items-center justify-center">
+                            <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-white">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                    <path d="M11 8v6"></path>
+                                    <path d="M8 11h6"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-2">Luxury Interior Project</h3>
+                        <p class="text-sm text-neutral-600 font-light">Premium Interior Design &amp; Furnishing</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Row House"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/0 group-hover:bg-neutral-900/40 transition-all duration-500 flex items-center justify-center">
+                            <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-white">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                    <path d="M11 8v6"></path>
+                                    <path d="M8 11h6"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-2">Premium Row Houses</h3>
+                        <p class="text-sm text-neutral-600 font-light">Contemporary Row House Development</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group cursor-pointer">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Renovation"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-neutral-900/0 group-hover:bg-neutral-900/40 transition-all duration-500 flex items-center justify-center">
+                            <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-white">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                    <path d="M11 8v6"></path>
+                                    <path d="M8 11h6"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-lg sm:text-xl font-medium text-neutral-700 mb-2">Complete Renovation</h3>
+                        <p class="text-sm text-neutral-600 font-light">Full Home Renovation &amp; Remodeling</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Social Proof Section -->
+    <section class="py-20 sm:py-32 bg-neutral-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 sm:gap-12 text-center stats-section mb-20">
+                <div class="stat-item">
+                    <div class="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight mb-3">27+</div>
+                    <div class="text-sm sm:text-base text-neutral-400 font-light">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight mb-3">200+</div>
+                    <div class="text-sm sm:text-base text-neutral-400 font-light">Projects Completed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight mb-3">150+</div>
+                    <div class="text-sm sm:text-base text-neutral-400 font-light">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight mb-3">100%</div>
+                    <div class="text-sm sm:text-base text-neutral-400 font-light">Quality Assured</div>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-center mb-12 sm:mb-16">
+                    Client Testimonials</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 testimonials-section">
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 testimonial-card">
+                        <div class="flex gap-1 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <p class="text-sm sm:text-base text-neutral-300 font-light leading-relaxed mb-6">
+                            "K N Builders delivered our villa exactly as promised. The quality of construction and
+                            attention to detail was outstanding. Highly professional team!"
+                        </p>
+                        <div class="font-medium">Amit Mehta</div>
+                        <div class="text-sm text-neutral-400 font-light">Villa Owner, Bandra</div>
+                    </div>
+
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 testimonial-card">
+                        <div class="flex gap-1 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <p class="text-sm sm:text-base text-neutral-300 font-light leading-relaxed mb-6">
+                            "Best builder in Mumbai! They completed our commercial project on time with excellent
+                            workmanship. Transparent pricing and great communication throughout."
+                        </p>
+                        <div class="font-medium">Priya Sharma</div>
+                        <div class="text-sm text-neutral-400 font-light">Business Owner</div>
+                    </div>
+
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 testimonial-card">
+                        <div class="flex gap-1 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <p class="text-sm sm:text-base text-neutral-300 font-light leading-relaxed mb-6">
+                            "The renovation work done by K N Builders transformed our old apartment into a modern home.
+                            Very satisfied with their interior design expertise."
+                        </p>
+                        <div class="font-medium">Rajesh Kapoor</div>
+                        <div class="text-sm text-neutral-400 font-light">Apartment Owner</div>
+                    </div>
+
+                    <div class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 sm:p-8 testimonial-card">
+                        <div class="flex gap-1 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor" stroke="none" class="text-yellow-400">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <p class="text-sm sm:text-base text-neutral-300 font-light leading-relaxed mb-6">
+                            "Reliable and trustworthy builders. They handled our residential project with utmost
+                            professionalism. Would definitely recommend K N Builders."
+                        </p>
+                        <div class="font-medium">Neha Desai</div>
+                        <div class="text-sm text-neutral-400 font-light">Homeowner</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="py-20 sm:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-16 location-title">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-neutral-700 mb-6">
+                    Visit Our Office
+                </h2>
+                <p class="text-base sm:text-lg text-neutral-600 font-light max-w-2xl mx-auto">
+                    Conveniently located in Bandra West, Mumbai
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-neutral-100 rounded-xl flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-neutral-700">
+                                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-medium text-neutral-700 mb-2">Address</h3>
+                            <p class="text-sm text-neutral-600 font-light leading-relaxed">
+
+                                203, 2nd Floor,<br> 16th Rd, Bandra West,<br> Mumbai, Maharashtra 400050
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-neutral-100 rounded-xl flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-neutral-700">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-medium text-neutral-700 mb-2">Phone</h3>
+                            <a href="tel:+9198336 52887"
+                                class="text-sm text-neutral-600 font-light hover:text-neutral-700 transition-colors">
+                                +91 98336 52887
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-neutral-100 rounded-xl flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-neutral-700">
+                                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-medium text-neutral-700 mb-2">Email</h3>
+                            <a href="mailto:info@knbuilders.com"
+                                class="text-sm text-neutral-600 font-light hover:text-neutral-700 transition-colors">
+                                info@knbuilders.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="w-12 h-12 bg-neutral-100 rounded-xl flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" class="text-neutral-700">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-medium text-neutral-700 mb-2">Working Hours</h3>
+                            <p class="text-sm text-neutral-600 font-light leading-relaxed">
+                                Monday - Saturday: 9:00 AM - 7:00 PM<br>
+                                Sunday: By Appointment Only
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="aspect-[4/3] bg-neutral-200 rounded-2xl overflow-hidden">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.0!2d72.8261!3d19.0596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDAzJzM0LjYiTiA3MsKwNDknMzMuOSJF!5e0!3m2!1sen!2sin!4v1234567890"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 sm:py-32 bg-neutral-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 sm:mb-16 contact-title">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-neutral-700 mb-6">
+                    Start Your Project Today
+                </h2>
+                <p class="text-base sm:text-lg text-neutral-600 font-light max-w-2xl mx-auto">
+                    Get a free consultation and quote for your construction needs
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-6 sm:p-10 md:p-12 shadow-xl contact-form">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-neutral-600 mb-2">Full Name *</label>
+                            <input type="text" placeholder="Enter your name"
+                                class="w-full px-4 py-3 rounded-xl border border-neutral-200 focus:border-neutral-900 focus:outline-none transition-colors text-sm"
+                                required="">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-neutral-600 mb-2">Phone Number *</label>
+                            <input type="tel" placeholder="+91 12345 67890"
+                                class="w-full px-4 py-3 rounded-xl border border-neutral-200 focus:border-neutral-900 focus:outline-none transition-colors text-sm"
+                                required="">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-neutral-600 mb-2">Email Address</label>
+                        <input type="email" placeholder="your@email.com"
+                            class="w-full px-4 py-3 rounded-xl border border-neutral-200 focus:border-neutral-900 focus:outline-none transition-colors text-sm">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-neutral-600 mb-2">Project Type *</label>
+                        <select
+                            class="w-full px-4 py-3 rounded-xl border border-neutral-200 focus:border-neutral-900 focus:outline-none transition-colors text-sm text-neutral-600"
+                            required="">
+                            <option value="">Select project type</option>
+                            <option value=" residential">Residential Construction</option>
+                            <option value="commercial">Commercial Construction</option>
+                            <option value="renovation">Renovation &amp; Remodeling</option>
+                            <option value="interior">Interior Design</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-neutral-600 mb-2">Project Details *</label>
+                        <textarea rows="5" placeholder="Tell us about your project requirements..."
+                            class="w-full px-4 py-3 rounded-xl border border-neutral-200 focus:border-neutral-900 focus:outline-none transition-colors text-sm resize-none"
+                            required=""></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-neutral-900 text-white py-4 rounded-xl text-base font-medium hover:bg-neutral-800 transition-all duration-300 hover:shadow-xl flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m22 2-7 20-4-9-9-4Z"></path>
+                            <path d="M22 2 11 13"></path>
+                        </svg>
+                        Get Free Quote
+                    </button>
+                </form>
+
+                <div class="mt-8 pt-8 border-t border-neutral-200">
+                    <p class="text-sm text-neutral-600 mb-4 font-light text-center">Or contact us directly</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/919833652887" target="_blank"
+                            class="flex-1 inline-flex items-center justify-center gap-3 bg-green-500 text-white px-6 py-3 rounded-xl text-sm font-medium hover:bg-green-600 transition-all duration-300 hover:shadow-lg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            WhatsApp
+                        </a>
+                        <a href="tel:+919833652887"
+                            class="flex-1 inline-flex items-center justify-center gap-3 bg-blue-500 text-white px-6 py-3 rounded-xl text-sm font-medium hover:bg-blue-600 transition-all duration-300 hover:shadow-lg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-800 text-white py-12 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="text-2xl font-semibold tracking-tight mb-4">
+                        <span class="tracking-tighter">KN</span> Builders
+                    </div>
+                    <p class="text-sm text-neutral-400 font-light leading-relaxed mb-4">
+                        Your trusted partner for quality construction and real estate development in Mumbai.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect width="4" height="12" x="2" y="9"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-base font-medium mb-4">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-neutral-400 font-light">
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Our Services</a></li>
+                        <li><a href="#specialization" class="hover:text-white transition-colors">Specialization</a></li>
+                        <li><a href="#gallery" class="hover:text-white transition-colors">Projects</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-base font-medium mb-4">Our Services</h4>
+                    <ul class="space-y-3 text-sm text-neutral-400 font-light">
+                        <li>Residential Construction</li>
+                        <li>Commercial Projects</li>
+                        <li>Renovation Work</li>
+                        <li>Interior Design</li>
+                        <li>Real Estate Development</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-base font-medium mb-4">Contact Info</h4>
+                    <div class="space-y-3 text-sm text-neutral-400 font-light">
+                        <div class="flex items-start gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="mt-0.5 flex-shrink-0">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>203, 2nd Floor, 16th Rd, Bandra West, Mumbai, Maharashtra 400050</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="flex-shrink-0">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                            <a href="tel:+919833652887" class="hover:text-white transition-colors">+91 98336 52887</a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" class="flex-shrink-0">
+                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <a href="mailto:info@knbuilders.com"
+                                class="hover:text-white transition-colors">info@knbuilders.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-neutral-400 font-light">
+                <div>© 2025 K N Builders. All rights reserved.</div>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero Animation
+        gsap.from('.hero-content', {
+            opacity: 0,
+            y: 50,
+            duration: 1.2,
+            ease: 'power3.out',
+            delay: 0.3
+        });
+
+        // About Text & Image Animation
+        gsap.from('.about-text', {
+            scrollTrigger: {
+                trigger: '.about-text',
+                start: 'top 80%',
+            },
+            opacity: 0,
+            x: -30,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        gsap.from('.about-image', {
+            scrollTrigger: {
+                trigger: '.about-image',
+                start: 'top 80%',
+            },
+            opacity: 0,
+            x: 30,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        // Feature Cards Animation
+        gsap.from('.feature-card', {
+            scrollTrigger: {
+                trigger: '.feature-card',
+                start: 'top 85%',
+            },
+            opacity: 0,
+            y: 40,
+            stagger: 0.15,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        // Specialization Cards Animation
+        gsap.from('.specialization-card', {
+            scrollTrigger: {
+                trigger: '.specialization-card',
+                start: 'top 85%',
+            },
+            opacity: 0.9,
+            y: 40,
+            stagger: 0.1,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        // Services Title Animation
+        gsap.from('.services-title', {
+            scrollTrigger: {
+                trigger: '.services-title',
+                start: 'top 80%',
+            },
+            opacity: 0,
+            y: 30,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        // Service Cards Animation
+        gsap.from('.service-card', {
+            scrollTrigger: {
+                trigger: '.service-card',
+                start: 'top 85%',
+            },
+            opacity: 0.9,
+            y: 50,
+            stagger: 0.1,
+            duration: 0.9,
+            ease: 'power2.out'
+        });
+
+        // Gallery Title Animation
+        gsap.from('.gallery-title', {
+            scrollTrigger: {
+                trigger: '.gallery-title',
+                start: 'top 80%',
+            },
+            opacity: 0,
+            y: 30,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        // Gallery Items Animation
+        gsap.from('.gallery-item', {
+            scrollTrigger: {
+                trigger: '.gallery-item',
+                start: 'top 85%',
+            },
+            opacity: 0,
+            scale: 0.9,
+            stagger: 0.1,
+            duration: 0.7,
+            ease: 'power2.out'
+        });
+
+        // Stats Animation
+        gsap.from('.stat-item', {
+            scrollTrigger: {
+                trigger: '.stats-section',
+                start: 'top 75%',
+            },
+            opacity: 0,
+            y: 40,
+            stagger: 0.2,
+            duration: 0.9,
+            ease: 'power2.out'
+        });
+
+        // Testimonials Animation
+        gsap.from('.testimonial-card', {
+            scrollTrigger: {
+                trigger: '.testimonials-section',
+                start: 'top 80%',
+            },
+            opacity: 0,
+            x: -30,
+            stagger: 0.2,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        // Location Title Animation
+        gsap.from('.location-title', {
+            scrollTrigger: {
+                trigger: '.location-title',
+                start: 'top 80%',
+            },
+            opacity: 0,
+            y: 30,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        // Contact Title Animation
+        gsap.from('.contact-title', {
+            scrollTrigger: {
+                trigger: '.contact-title',
+                start: 'top 80%',
+            },
+            opacity: 0,
+            y: 30,
+            duration: 0.8,
+            ease: 'power2.out'
+        });
+
+        // Contact Form Animation
+        gsap.from('.contact-form', {
+            scrollTrigger: {
+                trigger: '.contact-form',
+                start: 'top 80%',
+            },
+            opacity: 0,
+            y: 40,
+            duration: 0.9,
+            ease: 'power2.out'
+        });
+
+        // Header scroll effect
+        let lastScroll = 0;
+        const header = document.getElementById('header');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > 100) {
+                header.classList.add('shadow-sm');
+            } else {
+                header.classList.remove('shadow-sm');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Three.js Particles for Hero
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({
+            canvas: document.getElementById('particles-canvas'),
+            alpha: true,
+            antialias: true
+        });
+
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(window.devicePixelRatio);
+        camera.position.z = 5;
+
+        const particlesGeometry = new THREE.BufferGeometry();
+        const particlesCount = 800;
+        const posArray = new Float32Array(particlesCount * 3);
+
+        for (let i = 0; i < particlesCount * 3; i++) {
+            posArray[i] = (Math.random() - 0.5) * 10;
+        }
+
+        particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+
+        const particlesMaterial = new THREE.PointsMaterial({
+            size: 0.015,
+            color: 0x0000e4,
+            transparent: true,
+            opacity: 0.6
+        });
+
+        const particlesMesh = new THREE.Points(particlesGeometry, particlesMaterial);
+        scene.add(particlesMesh);
+
+        let mouseX = 0;
+        let mouseY = 0;
+
+        document.addEventListener('mousemove', (event) => {
+            mouseX = event.clientX / window.innerWidth - 0.5;
+            mouseY = event.clientY / window.innerHeight - 0.5;
+        });
+
+        const animateParticles = () => {
+            requestAnimationFrame(animateParticles);
+
+            particlesMesh.rotation.y += 0.0005;
+            particlesMesh.rotation.x = mouseY * 0.1;
+            particlesMesh.rotation.y = mouseX * 0.1;
+
+            renderer.render(scene, camera);
+        };
+
+        animateParticles();
+
+        // Gallery Particles
+        const galleryCanvas = document.getElementById('gallery-particles');
+        const galleryScene = new THREE.Scene();
+        const galleryCamera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const galleryRenderer = new THREE.WebGLRenderer({
+            canvas: galleryCanvas,
+            alpha: true,
+            antialias: true
+        });
+
+        galleryRenderer.setSize(window.innerWidth, window.innerHeight);
+        galleryRenderer.setPixelRatio(window.devicePixelRatio);
+        galleryCamera.position.z = 5;
+
+        const galleryParticlesGeometry = new THREE.BufferGeometry();
+        const galleryParticlesCount = 400;
+        const galleryPosArray = new Float32Array(galleryParticlesCount * 3);
+
+        for (let i = 0; i < galleryParticlesCount * 3; i++) {
+            galleryPosArray[i] = (Math.random() - 0.5) * 8;
+        }
+
+        galleryParticlesGeometry.setAttribute('position', new THREE.BufferAttribute(galleryPosArray, 3));
+
+        const galleryParticlesMaterial = new THREE.PointsMaterial({
+            size: 0.012,
+            color: 0x0000e4,
+            transparent: true,
+            opacity: 0.4
+        });
+
+        const galleryParticlesMesh = new THREE.Points(galleryParticlesGeometry, galleryParticlesMaterial);
+        galleryScene.add(galleryParticlesMesh);
+
+        const animateGalleryParticles = () => {
+            requestAnimationFrame(animateGalleryParticles);
+
+            galleryParticlesMesh.rotation.y += 0.0003;
+            galleryParticlesMesh.rotation.x += 0.0002;
+
+            galleryRenderer.render(galleryScene, galleryCamera);
+        };
+
+        animateGalleryParticles();
+
+        // Resize Handler
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+
+            galleryCamera.aspect = window.innerWidth / window.innerHeight;
+            galleryCamera.updateProjectionMatrix();
+            galleryRenderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your inquiry! We will contact you within 24 hours.');
+            e.target.reset();
+        });
+    </script>
+
+</body>
+
+</html>
